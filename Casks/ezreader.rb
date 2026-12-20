@@ -1,6 +1,6 @@
 cask "ezreader" do
-  version "1.7.5"
-  sha256 "225fbc683fd8bbe272c1cd7e258c30aa54e8fbf9a253e62206276e58bb4f8822"
+  version "1.7.6"
+  sha256 "69c91be37f0bdb53b5b73c2e12af1679ef5177ddba56df7b50bc9936048bb200"
 
   url "https://github.com/alxbdn/homebrew-ezreader/releases/download/v#{version}/ezreader-#{version}-macos-universal.dmg"
   name "EzReader"
